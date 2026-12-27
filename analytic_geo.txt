@@ -1,0 +1,28 @@
+#separator:tab
+#html:true
+#tags column:3
+Prove the Pythagorean identity	<br>Apply \(sin(\theta) = a, cos(\theta) = b \) to a triangle with a hypotenuse of \(1\) to the Pythagorean theorem:\[\sin^2(\theta)+\cos^2(\theta)=1\]	Core
+Derive \(1+tan^2(\theta)\) identity	\[1+\tan^2(\theta)=\sec^2(\theta)\]	Core
+Derive \(1+cot^2(\theta)\) identity	\[1+\cot^2(\theta)=\csc^2(\theta)\]	Core
+State \(sin(a+b)\) formula	\[\sin(a+b)=\sin a \cos b+\cos a \sin b\]	Advanced
+State \(cos(a+b)\) formula	\[\cos(a+b)=\cos a \cos b-\sin a \sin b\]	Advanced
+State \(tan(a+b)\)&nbsp; formula	\[\tan(a+b)=\frac{\tan a+\tan b}{1-\tan a \tan b}\]	Advanced
+State \(sin(a-b)\) formula	\[\sin(a-b)=\sin a \cos b-\cos a \sin b\]	Advanced
+State \(cos(a-b)\) formula	\[\cos(a-b)=\cos a \cos b+\sin a \sin b\]	Advanced
+State double-angle \(sin(\theta)\) formula	Can be proved using the sin(a+b) formula if \(a = b = \theta\).\[\sin(2\theta)=2\sin\theta\cos\theta\]	Advanced
+State double-angle \(cos(\theta)\) formula	\[\cos(2\theta)=\cos^2\theta-\sin^2\theta\]	Advanced
+State double-angle \(tan(\theta)\) formula	\[\tan(2\theta)=\frac{2\tan\theta}{1-\tan^2\theta}\]	Advanced
+Circle: How many foci?	1 focus at the center (degenerate ellipse). Eccentricity e = 0.	Algorithms Conics: Foci
+Circle: How to find focus?	Center of circle (h,k) in standard form (x-h)^2 + (y-k)^2 = r^2.	Algorithms Conics: Foci
+Parabola: How many foci?	1 focus along the axis of symmetry. Eccentricity e = 1.	Algorithms Conics: Foci
+Parabola: Algorithm to find focus	1. Identify axis of symmetry (x or y). 2. Write parabola in standard form y = x^2/(4p) or x = y^2/(4p). 3. Focus is distance p along axis from vertex.	Algorithms Conics: Foci
+Ellipse: How many foci?	2 foci along major axis, inside ellipse. Eccentricity 0 &lt; e &lt; 1.	Algorithms Conics: Foci
+Ellipse: Algorithm to find foci	1. Identify major axis (larger denominator a^2). 2. Compute c = √(a^2 - b^2). 3. Place foci along major axis ±c from center.	Algorithms Conics: Foci
+Hyperbola: How many foci?	2 foci, one in each branch along transverse axis. Eccentricity e &gt; 1.	Algorithms Conics: Foci
+Hyperbola: Algorithm to find foci	1. Identify transverse axis (positive term). 2. Compute c = √(a^2 + b^2). 3. Place foci along transverse axis ±c from center.	Algorithms Conics: Foci
+Centroid	The intersection of a triangle's medians. Consider \(A = (x_1,y_1), B = (x_2,y_2), C = (x_3,y_3) \). The corresponding centroid is:<br><br>\[ centroid = (\frac{x_1 + x_2 + x_3}{3}, \frac{y_1 + y_2 + y_3}{3}) \]	"""GeometryFoundations"""
+what is an orthocenter of a triangle?&nbsp;	the orthocenter is the intersection of the perpendiculars (altitudes) of a triangle.&nbsp;	"""GeometryFoundations"""
+what are (altitudes) perpendiculars?	These are the line segments that are drawn from a vertex of a triangle that are perpendicular to the other side	"""GeometryFoundations"""
+What are the medians of a triangle?	Lines joining vertices to the midpoint of the opposite side	"""GeometryFoundations"""
+Medial triangle	triangle formed by the midpoints of a larger ambient triangle.	"""GeometryFoundations"""
+circumcenter	The center of the unique circle passing through the vertices of a triangle \(\Delta ABC\).<br>	"""GeometryFoundations"""

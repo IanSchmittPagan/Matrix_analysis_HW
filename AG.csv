@@ -1,0 +1,72 @@
+#separator:tab
+#html:true
+Circle: How many foci?	1 focus at the center (degenerate ellipse). Eccentricity e = 0.
+Circle: How to find focus?	Center of circle (h,k) in standard form (x-h)^2 + (y-k)^2 = r^2.
+Parabola: How many foci?	1 focus along the axis of symmetry. Eccentricity e = 1.
+Parabola: Algorithm to find focus	1. Identify axis of symmetry (x or y). 2. Write parabola in standard form y = x^2/(4p) or x = y^2/(4p). 3. Focus is distance p along axis from vertex.
+Ellipse: How many foci?	2 foci along major axis, inside ellipse. Eccentricity 0 &lt; e &lt; 1.
+Ellipse: Algorithm to find foci	1. Identify major axis (larger denominator a^2). 2. Compute c = √(a^2 - b^2). 3. Place foci along major axis ±c from center.
+Hyperbola: How many foci?	2 foci, one in each branch along transverse axis. Eccentricity e &gt; 1.
+Hyperbola: Algorithm to find foci	1. Identify transverse axis (positive term). 2. Compute c = √(a^2 + b^2). 3. Place foci along transverse axis ±c from center.
+Circle: center and radius of \(x^2 + y^2 - 6x + 8y + 9 = 0\)	Center (3,-4), Radius 4
+Circle through points (1,2), (3,4), (5,6)	\(x^2+y^2-6x-12y+7=0\)
+Circle tangent to line \(y=x+1\) passing through (2,3)	Center (4,1), Radius √2
+Circle intersection with \(y=2x+1 \ for \  x^2+y^2=25\)	Points (2,5),( -1, -1)
+Circle: center and radius of \((x+1)^2 + (y-2)^2 = 9\)	Center (-1,2), Radius 3
+Circle: center and radius of \(x^2 + y^2 = 36\)	Center (0,0), Radius 6
+Circle: radius if center at (1,-1) and passes through (4,2)	Radius 3√2
+Parabola: vertex of \(y^2 - 6y - 4x +3 =0\)	Vertex (-6,3)
+Parabola: axis of symmetry for \(y^2 - 6y - 4x +3 =0\)	Horizontal
+Parabola: focus for \( y^2 - 6y - 4x +3 =0\)	(-5,3)
+Parabola: directrix for \(y^2 -6y -4x +3=0\)	x=-7
+Parabola: vertex for \(x=-2y^2+8y-3\)	Vertex (5,2)
+Parabola: axis of symmetry for \(x=-2y^2+8y-3\)	Vertical
+Parabola: focus for \(x=-2y^2+8y-3\)	(4,2)
+Parabola: directrix for \(x=-2y^2+8y-3\)	x=6
+Parabola: intersection with line \(y=2x+1\) for \(y=x^2-4x+3\)	Points (3+√7,7+2√7),(3-√7,7-2√7)
+Circle: radius if \(x^2+y^2+4x-6y+4=0\)	√21
+Circle: center and radius of \((x-2)^2 + (y+5)^2 =25\)	Center (2,-5), Radius 5
+Parabola: focus for \(y = x^2/8\)	Focus (0,2)
+Parabola: directrix for \(y = x^2/8\)	y=-2
+Ellipse: center and axes for \(x^2/16 + y^2/9 = 1\)	Center (0,0), Major axis x=8, Minor axis y=6
+Ellipse: foci for \(x^2/16 + y^2/9 =1\)	Foci (±√7,0)
+Ellipse: eccentricity for \(x^2/16 + y^2/9 =1\)	e = √7/4
+Ellipse: vertex along major axis for \(x^2/25 + y^2/16 =1\)	(±5,0)
+Ellipse: vertex along minor axis for \(x^2/25 + y^2/16 =1\)	(0,±4)
+Ellipse: foci for \(x^2/25 + y^2/16 =1\)	Foci (±3,0)
+Ellipse: center and axes for \((x-2)^2/9 + (y+1)^2/4 =1\)	Center (2,-1), Major axis x=6, Minor axis y=4
+Ellipse: foci for \((x-2)^2/9 + (y+1)^2/4 =1\)	Foci (2±√5,-1)
+Ellipse: eccentricity for \((x-2)^2/9 + (y+1)^2/4 =1\)	e = √5/3
+Ellipse: sum of distances to foci constant for \(x^2/16 + y^2/9 =1\)	Sum = 2a = 8
+Ellipse: center and axes for \(x^2/36 + y^2/49 =1\)	Center (0,0), Major axis y=14, Minor axis x=12
+Ellipse: foci for \(x^2/36 + y^2/49 =1\)	Foci (0,±√13*?) Wait compute: c=√(49-36)=√13 → Foci (0,±√13)
+Ellipse: eccentricity for \(x^2/36 + y^2/49 =1\)	e=√13/7
+Ellipse: vertex along major axis for \(x^2/36 + y^2/49 =1\)	(0,±7)
+Ellipse: vertex along minor axis for \(x^2/36 + y^2/49 =1\)	(±6,0)
+Ellipse: foci for \((x+3)^2/16 + (y-2)^2/9 =1\)	Foci (-3±√7,2)
+Ellipse: eccentricity for \((x+3)^2/16 + (y-2)^2/9 =1\)	e=√7/4
+Ellipse: center and axes for \((x-1)^2/25 + (y+4)^2/16 =1\)	Center (1,-4), Major axis x=10, Minor axis y=8
+Ellipse: foci for \((x-1)^2/25 + (y+4)^2/16 =1\)	Foci (1±3,-4)
+Ellipse: eccentricity for \((x-1)^2/25 + (y+4)^2/16 =1\)	e=3/5
+Hyperbola: standard form \(x^2/9 - y^2/16 =1\): center, transverse axis	Center (0,0), Transverse axis x=6
+Hyperbola: foci \(x^2/9 - y^2/16 =1\)	Foci (±5,0)
+Hyperbola: eccentricity \(x^2/9 - y^2/16 =1\)	\(e=√(a^2+b^2)/a=√25/3=5/3\)
+Hyperbola: vertices for \(x^2/9 - y^2/16 =1\)	(±3,0)
+Hyperbola: asymptotes for \(x^2/9 - y^2/16 =1\)	y= ±(4/3)x
+Hyperbola: standard form \(y^2/16 - x^2/9 =1\)	Center (0,0), Transverse axis y-axis
+Hyperbola: foci \(y^2/16 - x^2/9 =1\)	Foci (0,±5)
+Hyperbola: eccentricity \(y^2/16 - x^2/9 =1\)	e=5/4
+Hyperbola: vertices \(y^2/16 - x^2/9 =1\)	(0,±4)
+Hyperbola: asymptotes \(y^2/16 - x^2/9 =1\)	y= ±(4/3)x
+Hyperbola: center and transverse axis for \((x-1)^2/25 - (y+2)^2/16 =1\)	Center (1,-2), Transverse axis horizontal, length 10
+Hyperbola: foci for \((x-1)^2/25 - (y+2)^2/16 =1\)	Foci (1±√41,-2)
+Hyperbola: eccentricity for \((x-1)^2/25 - (y+2)^2/16 =1\)	e=√41/5
+Hyperbola: vertices for \((x-1)^2/25 - (y+2)^2/16 =1\)	(1±5,-2)
+Hyperbola: asymptotes for \((x-1)^2/25 - (y+2)^2/16 =1\)	y+2 = ±(4/5)(x-1)
+Hyperbola: standard form \(x^2/36 - y^2/9 =1\)	Center (0,0), Transverse axis horizontal, length 12
+Hyperbola: foci for \(x^2/36 - y^2/9 =1\)	Foci (±√45,0)
+Hyperbola: eccentricity \(x^2/36 - y^2/9 =1\)	e=√(36+9)/6=√45/6
+Hyperbola: vertices \(x^2/36 - y^2/9 =1\)	(±6,0)
+Hyperbola: asymptotes \(x^2/36 - y^2/9 =1\)	y= ±(1/2)x
+What is a hyperplane?	In the \(\mathbb{R}^n\)&nbsp; vector space, a hyperplane would be a flat hypersurface with a single degree of freedom removed. Analytically, a hyperplane would be:<br><br>\[ H : = \{ x \in \mathbb{R}^n | a^T x = b \} \subseteq \mathbb{R}^{n-1} \]<br><br>The vectors embedded within the hyperplane are normal to \(a \in \mathbb{R}^n \). These vectors encode directions along which we remain on the hypersurface.
+What is the definition of a displacement vector on hyperplane?	Consider a hyperplane \(H : = \{ x \in f| a^Tx = b \} \), Take \(x_1, x_2 \in H\). The displacement vector corresponding to these points is:<br><br>\[ v : = x_2 - x_1. \]<br><br>(Note: All the vectors on the hyperplane can be described as displacement vectors. Simply take two points that are on the vector and subtract them.)<br><br>

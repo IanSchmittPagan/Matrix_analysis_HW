@@ -1,0 +1,57 @@
+#separator:tab
+#html:true
+#guid column:1
+#notetype column:2
+#deck column:3
+#tags column:6
+AfN,d1wFbl	Basic	Matrix analysis	Householder matrices	\[ H_\omega = I - 2\omega\omega^* \]The geometric intuition is that Householder matrices are matrices that reflect vectors in \(\mathbb{C}^n\) across the hyperplane orthogonal to \(\omega\).<br>	
+KRJ-C7?_4,	Basic	Matrix analysis	Householder matrix eigenvalues	The corresponding eigenvalues of this matrix are therefore...<br><br>\[\lambda_1 = 1, \lambda_2 = -1\]<br><br>Furthermore, note that if we had the following vectors... <br><br>\[x,y \in \mathbb{R}^n \quad ||x||^2 = ||y||^2, x\neq y\]	
+NX=.?OiZA1	Basic	Matrix analysis	Schur factorization	Every square matrix \(A \in M_n\)&nbsp; is unitarily similar to an upper triangular matrix \(T\in M_n\). There exist \(U \in M_n\) unitary&nbsp; such that...<br><br>\[ A = UTU^*\]&nbsp;	
+NMUV]`rX}R	Basic	Matrix analysis	Cayleigh Hamilton theorem	Every square matrix: \(A \in M_n\)&nbsp;is annihilated by its associated characteristic polynomial:<br><br>&nbsp; \[P_A(A) = 0 \]	
+O=K9EH/GCX	Basic	Matrix analysis	Square matrices and perturbations \(\varepsilon &gt; 0 \)	Let \(A \in M_n.\) \(\forall \varepsilon&gt;0\) there exists an \(S \in M_n\) invertible, \(D\in M_n\) diagonal and some \(E \in M_n\) such that \(||E||_F &lt; \varepsilon\) and \(A = S(D+E)S^{-1}\)	
+"C!wFwzm]#D"	Basic	Matrix analysis	Normal matrices	For a matrix \(A\in M_n\), we say that \(A\) is normal if<br><br>\[AA^* = A^*A\]	
+xp0@9p?m+O	Basic	Matrix analysis	Relationship between normal hermitian and unitary matrices&nbsp;	All hermitian matrices&nbsp; \(H \in M_n\) such that \(H = H^*\) are normal. Furthermore, all unitary matrices \(U \in M_n\)&nbsp; such that \( UU^* = I = U^*U\) are also normal.&nbsp;<br><br>The converse is not necessarily true for either.&nbsp;	
+"H3m{YD{dC#"	Basic	Matrix analysis	When are upper triangular matrices diagonal?	When they are normal.<br><br>That is&nbsp; \(TT^* = T^*T = I\).<br>	
+NK_(n+S$UJ	Basic	Matrix analysis	Hermitian matrices	Hermitian matrices are the complex equivalent to symmetric matrices. Hermitian matrices are equal to their Hermitian adjoints. This is to say for \(H \in M_n\) hermitian<br><br>\[ H = H^* \]<br><br>	
+"Q})=Wl;H#P"	Basic	Matrix analysis	Unitary matrices	A matrix \(U \in M_n\) is unitary if&nbsp;<br><br>\[ UU^* = I = U^*U\]<br>	
+t=u;W3zK6A	Basic	Matrix analysis	Spectral theorem for Normal matrices	For a square matrix \(A \in M_n \) the following three conditions are equivalent:<br><br>1)&nbsp;The matrix \(A\) is normal<br>2) \(A\) is unitarily diagonalizable. This is to say \(\exists U, D \in M_n\) such that \(U \ unitary\) and \( D \ diagonal\) and<br><br>&nbsp;&nbsp;&nbsp; \[A = UDU^*\]3) The Frobenius norm of \(A\)<br><br>&nbsp;&nbsp;&nbsp; \[||A||^2_F = tra(A^* A) = \sum^n_{i=1} |\lambda_i|^2\]<br>	
+O;`P.r.:QV	Basic	Matrix analysis	Deviation from Normality	For any \(C \in M_n\), the value \(\|C\|_F^2 - \sum_{i=1}^n |\lambda_i(C)|^2\) is called ``the defect of \(C\)&nbsp;from normality''; by a theorem in lecture this quantity is always nonnegative and is equal to zero precisely when&nbsp;\(C\) is normal.	
+d^20|ap47~	Basic	Matrix analysis	Skew Hermitian matrices	Skew Hermitian matrices are matrices \(A\in M_n\) such that the following holds\[A^* = -A\]These are also normal.	
+qLGZnmK&al	Basic	Matrix analysis	What kinds of matrices have unit eigenvalues	Unitary matrices:<br><br>Let \(U\in M_n\), and suppose that \(\vec x \in \mathbb{C}^n\) was an associated eigenvector.<br>\[||U\vec x||^2_2 = &lt;U\vec x, U \vec x&gt; = (U \vec x)^*U\vec x = \lambda^* \vec x^* \lambda \vec x = \bar\lambda \lambda \vec x^* \vec x = \vec x^* (U^* U)\vec x \]<br>\[  \vec x^* \vec x = ||\lambda \vec x||^2_2 = ||x||_2^2; \]<br>	
+OG9R1xrf_,	Basic	Matrix analysis	What is the only matrix that is both Hermitian and Skew Hermitian?&nbsp;	The trivial map \(0 \in M_n\)	
+Q@^2d,A,H>	Basic	Matrix analysis	Map from Hermitians to Skew Hermitians	"\[A^* = A \implies U DU^* = \]<br>\[\begin{bmatrix} 
+\theta_1&amp; &amp; &amp; \\
+&amp; \theta_2 &amp; &amp; \\
+&amp; &amp; \ddots &amp; \\
+&amp; &amp; &amp; \theta_n
+\end{bmatrix},\theta_i \in \mathbb{R}\]<br>\[iA = UiDU^* = \begin{bmatrix} 
+i\theta_1&amp; &amp; &amp; \\
+&amp; i\theta_2 &amp; &amp; \\
+&amp; &amp; \ddots &amp; \\
+&amp; &amp; &amp; i\theta_n
+\end{bmatrix}\]<br><br>"	
+"M#QL3<ME+:"	Basic	Matrix analysis	Skew Hermitian to Unitary matrices	Suppose that \(A \in M_n\) is Skew Hermitian. We can thereby take&nbsp;<br><br>\[e^{A} = \sum^\infty_{i=1} \frac{1}{i!} A^i \]	
+FluOYQzA4}	Basic	Matrix analysis	Spectral theorem for real symmetric matrices	A symmetric matrix in the reals is real orthogonally diagonalizable	
+N@X%>5geNg	Basic	Matrix analysis	Jordan's theorem (No proof)	Every matrix \(A \in M_n\)&nbsp;has a canonical Jordan form \(J\in M_n\) such that \(A = UJU^*\) for \(U\) unitary.&nbsp;	
+HGNkwc+G+S	Basic	Matrix analysis	Rank of a matrix (Jordan interpretation)	Rank corresponds to the number of Jordan blocks that are nonzero in the Jordan form.	
+e2}8qZ~^V]	Basic	Matrix analysis	Diagonal matrices	A diagonal matrix has nonzero entries only on the main diagonal.	
+yOKIPK7W/X	Basic	Matrix analysis	"Ferrer&#x27;s diagram for eigenvalue \(\lambda\)"	A Ferrer’s diagram visually represents the sizes of Jordan blocks corresponding to an eigenvalue \(\lambda\).	
+HGq=!WRkAo	Basic	Matrix analysis	Dual sequence for matrices with nonzero eigenvalues	For matrices with eigenvalues \(	
+da$.R-bLSH	Basic	Matrix analysis	eq 0\), the dual sequence reflects Jordan block sizes ordered by decreasing nilpotent indices.		
+kNhu0-cyE%	Basic	Matrix analysis	Jordan chains for eigenvalue \(\lambda\)	A Jordan chain is a sequence of generalized eigenvectors \(v_1, v_2, ..., v_k\) satisfying \((A - \lambda I)v_1 = 0\) and \((A - \lambda I)v_{i+1} = v_i\).	
+CelNfS,K|2	Basic	Matrix analysis	Matrix decomposition theorem	For every \(A \in M_n\), there exist \(B, C \in M_n\) such that \(B\) is diagonalizable, \(C\) is nilpotent, and \(A = B + C\).	
+"Pv=#^$<K4["	Basic	Matrix analysis	Nilpotent invertibility property	If \(A, C\) are invertible and \(ABC = 0\), then \(B = 0\).	
+srD)KWJuM3	Basic	Matrix analysis	Jordan canonical form representation	Every matrix \(A\) is similar to a direct sum of Jordan blocks: \(A = SJS^{-1}\), where \(J = igoplus_i J_{n_i}(lpha_i)\).	
+yzp|n5QU.Z	Basic	Matrix analysis	Jordan block structure	\(J_n(lpha) = lpha I + N\), where \(N\) is nilpotent with ones on the superdiagonal.	
+r}O~s;HLn3	Basic	Matrix analysis	Nilpotent matrix \(C\)	A strictly upper triangular matrix with ones on the superdiagonal	
+s;qw+[|SKN	Basic	Matrix analysis	Annihilator polynomial	A polynomial \(p(t)\) such that \(p(A) = 0\).	
+Jl)Yq3=U$N	Basic	Matrix analysis	Minimal polynomial	The unique monic polynomial \(q_A(t)\) of smallest degree such that \(q_A(A) = 0\).	
+olGA(IPQ}N	Basic	Matrix analysis	Uniqueness of minimal polynomial	If two monic annihilators have minimal degree, their difference annihilates \(A\) with smaller degree, forcing equality.	
+JiRZ]XLVAS	Basic	Matrix analysis	Divisibility property	Every annihilator polynomial \(p(t)\) is divisible by the minimal polynomial \(q_A(t)\).	
+CT0USov|}V	Basic	Matrix analysis	Minimal vs characteristic polynomial roots	The minimal polynomial and the characteristic polynomial share the same roots, i.e., the eigenvalues of \(A\).	
+JW{F4[{bs]	Basic	Matrix analysis	Polynomial evaluation and similarity	If \(A = SJS^{-1}\), then for any polynomial \(p\), \(p(A) = Sp(J)S^{-1}\).	
+dxP7)E/z5S	Basic	Matrix analysis	Non-derogatory matrix	A matrix \(A\) whose minimal polynomial equals its characteristic polynomial.	
+Gak]0z^WS1	Basic	Matrix analysis	Companion matrix	The matrix representation associated with a monic polynomial whose characteristic polynomial matches the given polynomial.	
+Npu7rj,Ym<	Basic	Matrix analysis	Commutative family characterization	"\(A \in M_n\) is non-derogatory iff \(\{B \in M_n : AB = BA\} = \{p(A) : p 	ext{ is a complex polynomial}\}\)."	
+y2e03sl-{L	Basic	Matrix analysis	Weaker claim (diagonalizable case)	If \(A\) is diagonalizable, it is non-derogatory iff \(\{B \in M_n : AB = BA\} = \{p(A)\}\).	
+vrkHI~!@`R	Basic	Matrix analysis	Jordan theorem extended	Every matrix \(A \in M_n\) can be decomposed as A= B + C where&nbsp; \(B\in M_n\)&nbsp;is diagonalizable,&nbsp; \(C \in M_n\) is nilpotent.	

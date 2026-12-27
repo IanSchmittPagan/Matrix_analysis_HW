@@ -1,0 +1,22 @@
+Jordan's theorem (No proof);Every matrix \(A \in M_n\) can be decomposed as \(A = B + C\) where \(B\) is diagonalizable, \(C\) is nilpotent.
+Rank of a matrix (Jordan interpretation);Rank corresponds to the number of Jordan blocks that are nonzero in the Jordan form.
+Diagonal matrices;A diagonal matrix has nonzero entries only on the main diagonal.
+Ferrer's diagram for eigenvalue \(\lambda\);A Ferrer’s diagram visually represents the sizes of Jordan blocks corresponding to an eigenvalue \(\lambda\).
+Dual sequence for matrices with nonzero eigenvalues;For matrices with eigenvalues \(
+eq 0\), the dual sequence reflects Jordan block sizes ordered by decreasing nilpotent indices.
+Jordan chains for eigenvalue \(\lambda\);A Jordan chain is a sequence of generalized eigenvectors \(v_1, v_2, ..., v_k\) satisfying \((A - \lambda I)v_1 = 0\) and \((A - \lambda I)v_{i+1} = v_i\).
+Matrix decomposition theorem;For every \(A \in M_n\), there exist \(B, C \in M_n\) such that \(B\) is diagonalizable, \(C\) is nilpotent, and \(A = B + C\).
+Nilpotent invertibility property;If \(A, C\) are invertible and \(ABC = 0\), then \(B = 0\).
+Jordan canonical form representation;Every matrix \(A\) is similar to a direct sum of Jordan blocks: \(A = SJS^{-1}\), where \(J = igoplus_i J_{n_i}(lpha_i)\).
+Jordan block structure;\(J_n(lpha) = lpha I + N\), where \(N\) is nilpotent with ones on the superdiagonal.
+Nilpotent matrix \(C\);A strictly upper triangular matrix with ones on the superdiagonal; \(C^n = 0\).
+Annihilator polynomial;A polynomial \(p(t)\) such that \(p(A) = 0\).
+Minimal polynomial;The unique monic polynomial \(q_A(t)\) of smallest degree such that \(q_A(A) = 0\).
+Uniqueness of minimal polynomial;If two monic annihilators have minimal degree, their difference annihilates \(A\) with smaller degree, forcing equality.
+Divisibility property;Every annihilator polynomial \(p(t)\) is divisible by the minimal polynomial \(q_A(t)\).
+Minimal vs characteristic polynomial roots;The minimal polynomial and the characteristic polynomial share the same roots, i.e., the eigenvalues of \(A\).
+Polynomial evaluation and similarity;If \(A = SJS^{-1}\), then for any polynomial \(p\), \(p(A) = Sp(J)S^{-1}\).
+Non-derogatory matrix;A matrix \(A\) whose minimal polynomial equals its characteristic polynomial.
+Companion matrix;The matrix representation associated with a monic polynomial whose characteristic polynomial matches the given polynomial.
+Commutative family characterization;\(A \in M_n\) is non-derogatory iff \(\{B \in M_n : AB = BA\} = \{p(A) : p 	ext{ is a complex polynomial}\}\).
+Weaker claim (diagonalizable case);If \(A\) is diagonalizable, it is non-derogatory iff \(\{B \in M_n : AB = BA\} = \{p(A)\}\).
